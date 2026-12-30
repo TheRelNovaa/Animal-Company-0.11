@@ -1,9 +1,9 @@
 # Animal Company 0.11
 
-This doesn't come with a backend, you'll have to make your own. The API scripts are in `Scripts/AnimalCompany/AnimalCompany/API`, and you can change the backend URL in `AnimalCompanyAPI.cs`.
+This doesn't come with a backend, you'll have to make your own. The API scripts are in `Scripts/AnimalCompany/AnimalCompany/API`, and you can change the backend URL in `AnimalCompanyAPI.cs`
 
-The game uses Fusion 2, so make sure to change the App IDs in `PhotonAppSettings`. Don't use Photon Realtime or PUN, they won't work.
+The game uses Fusion 2, so make sure to change the App IDs in `PhotonAppSettings`. Don't use Photon Realtime or PUN, they won't work
 
-I'm pretty sure you need to have the app on a private App Lab listing to test it on VR.
+I'm pretty sure you need to have the app on a applab dont matter if public or private to test it on VR
 
-I also switched the lighting over to Bakery because Unity's built-in lighting just wouldn't bake properly.
+I also switched the lighting over to Bakery because Unity's built-in lighting just wouldn't bake bcuz its a gaybo
