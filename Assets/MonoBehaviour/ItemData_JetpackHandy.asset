@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfb1c9690dc634f05f0e9c49ccc584, type: 3}
+  m_Name: ItemData_JetpackHandy
+  m_EditorClassIdentifier:
+  itemName: Jetpack
+  price: 121
+  value: 33
+  type: 4
+  preview: {fileID: 1709254077376921, guid: 4d8045e3b8b6a884885671d84c3a2c40, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 61e3a3c96e2ab334e8e28545b8e46818, type: 2}

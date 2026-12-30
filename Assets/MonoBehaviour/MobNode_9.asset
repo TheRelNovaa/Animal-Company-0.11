@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36cc1b236a08ac8bacd7b037f4e6c64d, type: 3}
+  m_Name: MobNode
+  m_EditorClassIdentifier:
+  position: {x: 5.3497086, y: 144.68385}
+  label: RLGL
+  mob: {fileID: 1709254077376921, guid: d2532c698f8d9b64f82831eaa0b1f065, type: 2}
+  spawnCount: 1

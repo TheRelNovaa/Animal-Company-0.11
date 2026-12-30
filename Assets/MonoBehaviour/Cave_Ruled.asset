@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dad3c2d3481737a47223ccc1cc5414ed, type: 3}
+  m_Name: Cave_Ruled
+  m_EditorClassIdentifier:
+  tiles_Open:
+  - {fileID: 114587765826080250, guid: 02ead7ce888795949ba16ae64665d49b, type: 2}
+  tiles_I:
+  - {fileID: 114044625135789424, guid: e74db6b3ad4bb474cb9d3d8772156bd8, type: 2}
+  tiles_L:
+  - {fileID: 114709867586078768, guid: 69f344daa3a68ac478772c82d1d8c931, type: 2}
+  tiles_II:
+  - {fileID: 114709867586078768, guid: 18a4709bed18ee94dadd5dc56ed77800, type: 2}
+  tiles_U:
+  - {fileID: 114587765826080250, guid: ab06e8b6bbb40c84f857b08f9928c9fd, type: 2}
+  tiles_Closed:
+  - {fileID: 114884547391421755, guid: 62dda82fede42c24a88548d64b3e02bb, type: 2}

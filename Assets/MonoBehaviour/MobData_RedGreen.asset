@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5acef1b7fc35aaf22bc91348871c31, type: 3}
+  m_Name: MobData_RedGreen
+  m_EditorClassIdentifier:
+  monsterName: Red Light Green Light
+  health: 100
+  attackDamage: 100
+  attackSpeed: 0.1
+  walkSpeed:
+  - 6
+  runSpeed:
+  - 12
+  steeringSpeed: 540
+  timeHoldAtNavPoint: 1
+  bodySize: 1
+  attackRange: 3
+  attackForce: 25
+  searchPrecision:
+  - 5
+  - 8
+  searchWidth:
+  - 100
+  timeChasing: 10
+  timeSearching: 10
+  fov: 180
+  viewDistance:
+  - 14
+  hearingDistance: 20
+  hearingSensitivity: 1
+  angerMeterToAttack: 1
+  isRespawnInRandomNavPoint: 0
+  timeRevive: 60
+  emergeSFX: {fileID: 0}
+  encounterSFX: {fileID: 0}
+  footstepSFX: {fileID: 0}
+  attackSFX: {fileID: 11400000, guid: f3e03c9b23f3cc949bade93a3f01a741, type: 2}
+  killSFX: {fileID: 11400000, guid: f3e03c9b23f3cc949bade93a3f01a741, type: 2}
+  hitSFX: {fileID: 0}
+  dieSFX: {fileID: 0}

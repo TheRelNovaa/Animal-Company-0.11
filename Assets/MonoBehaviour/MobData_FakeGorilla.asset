@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5acef1b7fc35aaf22bc91348871c31, type: 3}
+  m_Name: MobData_FakeGorilla
+  m_EditorClassIdentifier:
+  monsterName: Fake Gorilla
+  health: 100
+  attackDamage: 6
+  attackSpeed: 0.2
+  walkSpeed:
+  - 1
+  runSpeed:
+  - 4
+  steeringSpeed: 480
+  timeHoldAtNavPoint: 0.1
+  bodySize: 0.35
+  attackRange: 0.7
+  attackForce: 0
+  searchPrecision:
+  - 3
+  searchWidth:
+  - 100
+  timeChasing: 5
+  timeSearching: 10
+  fov: 180
+  viewDistance:
+  - 5
+  - 8
+  hearingDistance: 8
+  hearingSensitivity: 0.3
+  angerMeterToAttack: 1
+  isRespawnInRandomNavPoint: 1
+  timeRevive: 60
+  emergeSFX: {fileID: 0}
+  encounterSFX: {fileID: 0}
+  footstepSFX: {fileID: 0}
+  attackSFX: {fileID: 0}
+  killSFX: {fileID: 11400000, guid: 74b6ec06ceb59f34e9d1375a2c293681, type: 2}
+  hitSFX: {fileID: 11400000, guid: 74b6ec06ceb59f34e9d1375a2c293681, type: 2}
+  dieSFX: {fileID: 0}

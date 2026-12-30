@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01440042dd0257cc3bf4bc40b1b3cec9, type: 3}
+  m_Name: SingleRoomArchetype
+  m_EditorClassIdentifier:
+  position: {x: 258.55505, y: 73.18628}
+  environmentProfile: {fileID: 11400000, guid: 41b663e5f4fc83d4c8d9c71beb0b1499, type: 2}
+  label: ToCave
+  tile: {fileID: 114630643969539439, guid: be58cffa40d056543bbf7a0c109db894, type: 2}

@@ -1,0 +1,9 @@
+{
+  "name": "SpatialSys.CommandLib",
+  "references": [
+    "SpatialSys.PriorityQueueNS",
+    "RSG.Promise",
+    "SpatialSys.Logging"
+  ],
+  "allowUnsafeCode": true
+}

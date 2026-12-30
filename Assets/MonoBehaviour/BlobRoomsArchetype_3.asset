@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61dfef508168c070687b1fdf4ab06a7d, type: 3}
+  m_Name: BlobRoomsArchetype
+  m_EditorClassIdentifier:
+  position: {x: 105.72313, y: 440.44498}
+  environmentProfile: {fileID: 11400000, guid: 41b663e5f4fc83d4c8d9c71beb0b1499, type: 2}
+  label: Small Forest
+  tilesets:
+  - {fileID: 11400000, guid: 5c31ee7f13f84884499809d19a9146ee, type: 2}
+  roomCount: 4
+  moreBlobby: 1

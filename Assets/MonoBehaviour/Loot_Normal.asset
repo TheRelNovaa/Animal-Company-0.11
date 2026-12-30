@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ff8ec9e83550acf065d0574b73abc0e, type: 3}
+  m_Name: Loot_Normal
+  m_EditorClassIdentifier:
+  items:
+  - item: {fileID: 114044625135789424, guid: 15c9942292ff98c47a05e9701738c8fd, type: 2}
+    weight: 9
+  - item: {fileID: 114044625135789424, guid: eed853d48736ce240b93ff49664c21a5, type: 2}
+    weight: 4
+  - item: {fileID: 114044625135789424, guid: 91ca0ba87f7b6144e9d7f29547fef44a, type: 2}
+    weight: 9
+  - item: {fileID: 114044625135789424, guid: 707de634602804541a5c9895d340d98a, type: 2}
+    weight: 4
+  - item: {fileID: 114372920208702427, guid: 4dc27c700f611b24496bbb1a2d1144e3, type: 2}
+    weight: 1
+  - item: {fileID: 114589667821646929, guid: 1d59ae61399859548a2c92e955a4962a, type: 2}
+    weight: 1
+  - item: {fileID: 114044625135789424, guid: 40853ae5d0f0b184ea49ffe747aa7cdb, type: 2}
+    weight: 1
+  - item: {fileID: 114589667821646929, guid: 8fbdbd94249571942a9e54724b53dd9f, type: 2}
+    weight: 1
+  - item: {fileID: 114044625135789424, guid: fd58f19fbed68104aace51457ae3158a, type: 2}
+    weight: 3
+  - item: {fileID: 114709867586078768, guid: 059279478449d3546891dd945cbd9806, type: 2}
+    weight: 6
+  - item: {fileID: 114709867586078768, guid: 728406c42366ba34592e4705d037c455, type: 2}
+    weight: 1
+  - item: {fileID: 114709867586078768, guid: bca32fbc786cbdc4eab11e88a9757181, type: 2}
+    weight: 1
+  - item: {fileID: 114709867586078768, guid: 3abb081b4eaf49a43850ec22069d551c, type: 2}
+    weight: 1

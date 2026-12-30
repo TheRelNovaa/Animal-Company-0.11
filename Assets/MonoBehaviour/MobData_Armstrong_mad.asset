@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5acef1b7fc35aaf22bc91348871c31, type: 3}
+  m_Name: MobData_Armstrong_mad
+  m_EditorClassIdentifier:
+  monsterName: Armstrong
+  health: 100
+  attackDamage: 26
+  attackSpeed: 2
+  walkSpeed:
+  - 3
+  - 3
+  runSpeed:
+  - 5
+  steeringSpeed: 240
+  timeHoldAtNavPoint: 1.5
+  bodySize: 0.5
+  attackRange: 1.2
+  attackForce: 10
+  searchPrecision:
+  - 3
+  - 5
+  searchWidth:
+  - 100
+  - 40
+  timeChasing: 10
+  timeSearching: 10
+  fov: 130
+  viewDistance:
+  - 8
+  hearingDistance: 8
+  hearingSensitivity: 0.3
+  angerMeterToAttack: 1
+  isRespawnInRandomNavPoint: 1
+  timeRevive: 60
+  emergeSFX: {fileID: 0}
+  encounterSFX: {fileID: 0}
+  footstepSFX: {fileID: 11400000, guid: 63e859c416ba79e43b80afbaf7c5132e, type: 2}
+  attackSFX: {fileID: 11400000, guid: c932e7b7cae73b24cb49c07f01f5da59, type: 2}
+  killSFX: {fileID: 11400000, guid: 74b6ec06ceb59f34e9d1375a2c293681, type: 2}
+  hitSFX: {fileID: 0}
+  dieSFX: {fileID: 0}

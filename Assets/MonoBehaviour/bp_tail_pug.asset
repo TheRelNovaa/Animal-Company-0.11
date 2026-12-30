@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 059ab78c0894da74b43e63f57875cda8, type: 3}
+  m_Name: bp_tail_pug
+  m_EditorClassIdentifier:
+  itemType: 10
+  partType: 8
+  position: {x: -0, y: 0, z: 0}
+  rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+  mesh: {fileID: 4300000, guid: bacbb2103c782e74c866e6d9850cc512, type: 2}
+  materials:
+  - {fileID: 2100000, guid: 96feea31a9e72da4ca33aec72b6117a9, type: 2}
+  bones: []
+  cage: []
+  attachmentPoints: []
+  eyePositionLeft: {x: 0, y: 0, z: 0}
+  eyePositionRight: {x: 0, y: 0, z: 0}
+  tailBones:
+  - rendererIndex: 0
+    position: {x: -0.06962211, y: 0.2069804, z: -0.001496688}
+    rotation: {x: 0.027402708, y: 0.023480343, z: 0.69782406, w: 0.71535957}
+  - rendererIndex: 2
+    position: {x: 9.2235855E-09, y: 0.07403955, z: -2.0861626E-09}
+    rotation: {x: -0.13107204, y: -0.05985801, z: 0.5392388, w: 0.82973415}
+  - rendererIndex: 1
+    position: {x: -7.3760744E-09, y: 0.07336084, z: -5.9604643E-10}
+    rotation: {x: 0.019390512, y: -0.16302754, z: 0.6567807, w: 0.7359926}

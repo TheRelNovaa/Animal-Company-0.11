@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5acef1b7fc35aaf22bc91348871c31, type: 3}
+  m_Name: MobData_LongAisle
+  m_EditorClassIdentifier:
+  monsterName: LongAisle
+  health: 100
+  attackDamage: 100
+  attackSpeed: 0.2
+  walkSpeed:
+  - 3.5
+  runSpeed:
+  - 8
+  - 12
+  steeringSpeed: 360
+  timeHoldAtNavPoint: 1
+  bodySize: 2
+  attackRange: 0.8
+  attackForce: 30
+  searchPrecision:
+  - 5
+  searchWidth:
+  - 100
+  timeChasing: 10
+  timeSearching: 10
+  fov: 110
+  viewDistance:
+  - 8
+  hearingDistance: 20
+  hearingSensitivity: 0.5
+  angerMeterToAttack: 1
+  isRespawnInRandomNavPoint: 1
+  timeRevive: 60
+  emergeSFX: {fileID: 0}
+  encounterSFX: {fileID: 11400000, guid: 15fa9c33cc12be8409ea369b4c20fc90, type: 2}
+  footstepSFX: {fileID: 0}
+  attackSFX: {fileID: 11400000, guid: 74b6ec06ceb59f34e9d1375a2c293681, type: 2}
+  killSFX: {fileID: 11400000, guid: 74b6ec06ceb59f34e9d1375a2c293681, type: 2}
+  hitSFX: {fileID: 0}
+  dieSFX: {fileID: 0}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01ae7d9e403e30f499aa25970b6407d8, type: 3}
+  m_Name: Forest
+  m_EditorClassIdentifier:
+  realtimeShadowColor: {r: 0.2042542, g: 0.2830189, b: 0.24199115, a: 1}
+  ambientColor: {r: 0.40784314, g: 0.62352943, b: 0.5024214, a: 1}
+  skyboxColor: {r: 0.78431374, g: 0.85490197, b: 1, a: 1}
+  fogColor: {r: 0.19824672, g: 0.254717, b: 0.21295254, a: 1}
+  fogDensity: 0.045
+  directionalLightColor: {r: 1, g: 0.96878123, b: 0, a: 1}
+  directionalLightIntensity: 0.9
+  spookiness: 0.15
+  reverbPreset: 16
+  useCustomGravity: 0
+  customGravity: {x: 0, y: -1, z: 0}

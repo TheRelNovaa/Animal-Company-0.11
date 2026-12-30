@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 132f1108f03ed6a34f142fe7e670de93, type: 3}
+  m_Name: Walk_Stone(Default)
+  m_EditorClassIdentifier:
+  audioClips:
+  - {fileID: 8300000, guid: 8c9380f7242d70c4f8ad827d86a8b8bf, type: 3}
+  - {fileID: 8300000, guid: 05002917b6c8bcb4d8b3e85ac19ddbe7, type: 3}
+  - {fileID: 8300000, guid: 26f6a7f909220484fab9ce1a3b0e4ae5, type: 3}
+  - {fileID: 8300000, guid: 64cb6f88f0a51e04b860a829107d6644, type: 3}
+  - {fileID: 8300000, guid: 331f9d17a5edc924ab3dd0a762ec5445, type: 3}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
+  rolloffMode: 0
+  falloffDistance: 30

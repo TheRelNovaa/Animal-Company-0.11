@@ -1,0 +1,19 @@
+{
+    "name": "PhotonVoice.Fusion.RealtimeBridge",
+    "rootNamespace": "",
+    "references": [
+        "Photon.Realtime",
+        "Fusion.Unity"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "FUSION_WEAVER"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

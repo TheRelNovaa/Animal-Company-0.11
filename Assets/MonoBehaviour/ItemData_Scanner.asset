@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfb1c9690dc634f05f0e9c49ccc584, type: 3}
+  m_Name: ItemData_Scanner
+  m_EditorClassIdentifier:
+  itemName: Scanner
+  price: 199
+  value: 32
+  type: 4
+  preview: {fileID: 1709254077376921, guid: 7d65cc4498e54f64a9e26945cce4aad6, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 6acdf2be5c836d74eb613067ce5f16a4, type: 2}

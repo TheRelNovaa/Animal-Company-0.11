@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01440042dd0257cc3bf4bc40b1b3cec9, type: 3}
+  m_Name: SingleRoomArchetype
+  m_EditorClassIdentifier:
+  position: {x: 143.85512, y: 150.40308}
+  environmentProfile: {fileID: 11400000, guid: f13eb5ff6caf8e6498616eba9a581441, type: 2}
+  label: CystPipe
+  tile: {fileID: 114572839542275309, guid: adf53841c8fd08d4e92920e8b0d41f7a, type: 2}

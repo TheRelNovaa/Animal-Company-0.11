@@ -1,0 +1,8 @@
+{
+  "name": "Fusion.Addons.Physics",
+  "references": [
+    "Fusion.Runtime",
+    "Fusion.Common"
+  ],
+  "allowUnsafeCode": true
+}

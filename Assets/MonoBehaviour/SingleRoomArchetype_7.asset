@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01440042dd0257cc3bf4bc40b1b3cec9, type: 3}
+  m_Name: SingleRoomArchetype
+  m_EditorClassIdentifier:
+  position: {x: 249.37779, y: -309.8697}
+  environmentProfile: {fileID: 11400000, guid: d9fc5ccc7fd11aa4b9dbb04ff5fb5b8b, type: 2}
+  label: Jumping Transition
+  tile: {fileID: 114220653531496868, guid: 83450e329402b10418b63014f2ecd5b8, type: 2}

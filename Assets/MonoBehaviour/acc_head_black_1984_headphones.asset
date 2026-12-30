@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1afb35de71f75c078e781af4055f821e, type: 3}
+  m_Name: acc_head_black_1984_headphones
+  m_EditorClassIdentifier:
+  itemType: 12
+  slotType: 1
+  isFittedAccessory: 0
+  position: {x: -6.068836E-09, y: 0.11358925, z: -0.073247336}
+  rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+  mesh: {fileID: 4300000, guid: b9b9efd522234d7438004bb5942e0c6d, type: 2}
+  material: {fileID: 2100000, guid: 291cde81c037fb047a2289f9b8442a3b, type: 2}
+  attachment:
+    name: head
+    type: 1
+    position: {x: 1.645408E-18, y: 0.11514163, z: -0.11802866}
+    rotation: {x: -0.81556624, y: -2.6301465E-17, z: 2.6301463E-17, w: 0.5786637}
+  cageData: {fileID: 0}
+  refitData:
+    verticesCageSpace: []
+    closestCagePoints: []
+    displacementVectors: []
+    closestCageTriangle:
+  bones:

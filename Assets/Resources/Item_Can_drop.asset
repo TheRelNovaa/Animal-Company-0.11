@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 132f1108f03ed6a34f142fe7e670de93, type: 3}
+  m_Name: Item_Can_drop
+  m_EditorClassIdentifier:
+  audioClips:
+  - {fileID: 8300000, guid: c5d1991a8dcc2094e9c6280e6ebf984b, type: 3}
+  - {fileID: 8300000, guid: 64f9227bf0215d4409b698baa7869731, type: 3}
+  - {fileID: 8300000, guid: cb4d2696f04bc0b45aa513fa1916e2d4, type: 3}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
+  rolloffMode: 0
+  falloffDistance: 30

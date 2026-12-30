@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01440042dd0257cc3bf4bc40b1b3cec9, type: 3}
+  m_Name: SingleRoomArchetype
+  m_EditorClassIdentifier:
+  position: {x: -482.22015, y: 131.24057}
+  environmentProfile: {fileID: 11400000, guid: 1c5daa1f56da71145bf7bf2cc19eb56f, type: 2}
+  label: Exit TP
+  tile: {fileID: 114743393880019028, guid: 7a4eded5dbe545c4682ed9f4e74bb0b5, type: 2}

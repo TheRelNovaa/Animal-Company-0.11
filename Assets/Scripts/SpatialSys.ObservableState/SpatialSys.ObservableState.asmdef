@@ -1,0 +1,7 @@
+{
+  "name": "SpatialSys.ObservableState",
+  "references": [
+    "SimpleJSON"
+  ],
+  "allowUnsafeCode": true
+}

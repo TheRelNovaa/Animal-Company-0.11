@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5acef1b7fc35aaf22bc91348871c31, type: 3}
+  m_Name: MobData_Bomber_mad
+  m_EditorClassIdentifier:
+  monsterName: Bomber-Mad
+  health: 100
+  attackDamage: 100
+  attackSpeed: 2
+  walkSpeed:
+  - 4
+  runSpeed:
+  - 9
+  steeringSpeed: 200
+  timeHoldAtNavPoint: 0.5
+  bodySize: 0.8
+  attackRange: 2
+  attackForce: 20
+  searchPrecision:
+  - 3
+  - 1.5
+  searchWidth:
+  - 100
+  - 20
+  timeChasing: 10
+  timeSearching: 10
+  fov: 90
+  viewDistance:
+  - 8
+  hearingDistance: 8
+  hearingSensitivity: 0.5
+  angerMeterToAttack: 1
+  isRespawnInRandomNavPoint: 1
+  timeRevive: 120
+  emergeSFX: {fileID: 0}
+  encounterSFX: {fileID: 11400000, guid: d9a4d00485cf51d43b58c42cbaaad809, type: 2}
+  footstepSFX: {fileID: 11400000, guid: 6c7bca60cbf6044489d2b3a2acb06ec2, type: 2}
+  attackSFX: {fileID: 11400000, guid: 46857366687acb04e89499424f54c802, type: 2}
+  killSFX: {fileID: 11400000, guid: 46857366687acb04e89499424f54c802, type: 2}
+  hitSFX: {fileID: 11400000, guid: c2fe2c7693761e54491edfaa6d712ec6, type: 2}
+  dieSFX: {fileID: 0}

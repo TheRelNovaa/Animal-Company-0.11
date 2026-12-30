@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 059ab78c0894da74b43e63f57875cda8, type: 3}
+  m_Name: bp_eye_gorilla
+  m_EditorClassIdentifier:
+  itemType: 5
+  partType: 3
+  position: {x: 0.0455115, y: 0, z: 0.032820426}
+  rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+  mesh: {fileID: 4300000, guid: 40b57970706f862408c14bcf721962ee, type: 2}
+  materials:
+  - {fileID: 2100000, guid: 8a638f86b5e29bf489153bc333b3e28b, type: 2}
+  bones: []
+  cage: []
+  attachmentPoints: []
+  eyePositionLeft: {x: 0, y: 0, z: 0}
+  eyePositionRight: {x: 0, y: 0, z: 0}
+  tailBones: []

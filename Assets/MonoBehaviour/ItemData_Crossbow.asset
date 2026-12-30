@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfb1c9690dc634f05f0e9c49ccc584, type: 3}
+  m_Name: ItemData_Crossbow
+  m_EditorClassIdentifier:
+  itemName: Crossbow
+  price: 999
+  value: 47
+  type: 4
+  preview: {fileID: 1709254077376921, guid: bcad24743c65f544db8035946bfd9255, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 9354e1e4fb0da444ab27c3beb7cc606d, type: 2}

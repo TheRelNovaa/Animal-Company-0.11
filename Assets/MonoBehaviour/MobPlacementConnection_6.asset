@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd4c8aa6b9c934e53623894916b43246, type: 3}
+  m_Name: MobPlacementConnection
+  m_EditorClassIdentifier:
+  from: {fileID: 11400000, guid: 3d26675587970084f837db4563af300e, type: 2}
+  to: {fileID: 11400000, guid: 2c1981e2a4285214e9066769b72b25a3, type: 2}

@@ -1,0 +1,7 @@
+{
+  "name": "SpatialSys.Logging",
+  "references": [
+    "SimpleJSON"
+  ],
+  "allowUnsafeCode": true
+}

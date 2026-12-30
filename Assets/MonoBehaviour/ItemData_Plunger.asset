@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfb1c9690dc634f05f0e9c49ccc584, type: 3}
+  m_Name: ItemData_Plunger
+  m_EditorClassIdentifier:
+  itemName: Plunger
+  price: 9999
+  value: 75
+  type: 2
+  preview: {fileID: 1709254077376921, guid: 5902bc2e960136c49872a7d72df7e811, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 4dc27c700f611b24496bbb1a2d1144e3, type: 2}

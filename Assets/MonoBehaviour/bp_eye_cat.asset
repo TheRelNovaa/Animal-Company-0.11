@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 059ab78c0894da74b43e63f57875cda8, type: 3}
+  m_Name: bp_eye_cat
+  m_EditorClassIdentifier:
+  itemType: 5
+  partType: 3
+  position: {x: 0.047088888, y: 0.045793865, z: 0.055466134}
+  rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+  mesh: {fileID: 4300000, guid: 13b2b6ae2168a87409ab8c15014af53c, type: 2}
+  materials:
+  - {fileID: 2100000, guid: aba1490908f6e594099b256c9655cf83, type: 2}
+  bones: []
+  cage: []
+  attachmentPoints: []
+  eyePositionLeft: {x: 0, y: 0, z: 0}
+  eyePositionRight: {x: 0, y: 0, z: 0}
+  tailBones: []

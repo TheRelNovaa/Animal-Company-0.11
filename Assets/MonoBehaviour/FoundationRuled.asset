@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dad3c2d3481737a47223ccc1cc5414ed, type: 3}
+  m_Name: FoundationRuled
+  m_EditorClassIdentifier:
+  tiles_Open:
+  - {fileID: 114694121525821480, guid: 263dbd6f8b26c384c96d665370608ded, type: 2}
+  - {fileID: 114919942235722503, guid: 14da15b37d1f89b41a537b631d108e54, type: 2}
+  - {fileID: 114743393880019028, guid: 778cb7bb0df967d429223b7ffddfc776, type: 2}
+  tiles_I:
+  - {fileID: 114875609422105747, guid: 06e929d24f5f7e342ba9238af4b320ac, type: 2}
+  - {fileID: 114919942235722503, guid: 12a151af6853cb740b75d9becd55758b, type: 2}
+  - {fileID: 114371939378208658, guid: 1e0408ab9c0f9914288b486a03fba3fc, type: 2}
+  tiles_L:
+  - {fileID: 114632457200066912, guid: d8f2b3b436d266e48bfbcf16fcacabe3, type: 2}
+  - {fileID: 114089843903986396, guid: e19ae2dfb12d60b45bc442bacf096fae, type: 2}
+  - {fileID: 114060945828524476, guid: 795270428558c834299943042de0449a, type: 2}
+  tiles_II:
+  - {fileID: 114002669891404536, guid: 9eb0c29813ef2f34a854df8418ff241c, type: 2}
+  - {fileID: 114217368724061974, guid: f135ba80866251749a723a2f159af7ff, type: 2}
+  - {fileID: 114719342369648492, guid: c8a3536cda0686b418f87e9897958d90, type: 2}
+  tiles_U:
+  - {fileID: 114587765826080250, guid: 9429f7fc64a1665438d3539430899694, type: 2}
+  tiles_Closed:
+  - {fileID: 114694121525821480, guid: 263dbd6f8b26c384c96d665370608ded, type: 2}

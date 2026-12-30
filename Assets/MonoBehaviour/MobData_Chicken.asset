@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5acef1b7fc35aaf22bc91348871c31, type: 3}
+  m_Name: MobData_Chicken
+  m_EditorClassIdentifier:
+  monsterName: Chicken
+  health: 100
+  attackDamage: 15
+  attackSpeed: 0.4
+  walkSpeed:
+  - 3
+  runSpeed:
+  - 5.5
+  steeringSpeed: 360
+  timeHoldAtNavPoint: 0
+  bodySize: 1
+  attackRange: 1.2
+  attackForce: 0
+  searchPrecision:
+  - 3
+  searchWidth:
+  - 100
+  timeChasing: 5
+  timeSearching: 10
+  fov: 300
+  viewDistance:
+  - 12
+  hearingDistance: 16
+  hearingSensitivity: 0.5
+  angerMeterToAttack: 1
+  isRespawnInRandomNavPoint: 0
+  timeRevive: 60
+  emergeSFX: {fileID: 0}
+  encounterSFX: {fileID: 11400000, guid: 3043d38f54eb7a24b82b274e31470e81, type: 2}
+  footstepSFX: {fileID: 11400000, guid: 71d5fdec814cf964d9c0bfbf6346d13b, type: 2}
+  attackSFX: {fileID: 11400000, guid: c932e7b7cae73b24cb49c07f01f5da59, type: 2}
+  killSFX: {fileID: 11400000, guid: 74b6ec06ceb59f34e9d1375a2c293681, type: 2}
+  hitSFX: {fileID: 11400000, guid: 74b6ec06ceb59f34e9d1375a2c293681, type: 2}
+  dieSFX: {fileID: 0}

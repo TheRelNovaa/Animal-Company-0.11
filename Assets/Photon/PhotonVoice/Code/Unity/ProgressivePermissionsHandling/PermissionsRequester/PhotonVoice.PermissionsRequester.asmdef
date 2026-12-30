@@ -1,0 +1,19 @@
+{
+    "name": "PhotonVoice.PermissionsRequester",
+    "rootNamespace": "",
+    "references": [
+        "GUID:b59fae9c7ebc1574e8690f2570b29d6f",
+        "GUID:759f6424ff9c3c99d201fd510a4d74c5"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "PHOTON_VOICE_R4 || PHOTON_VOICE_R5"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

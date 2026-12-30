@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 059ab78c0894da74b43e63f57875cda8, type: 3}
+  m_Name: bp_eye_frog
+  m_EditorClassIdentifier:
+  itemType: 5
+  partType: 3
+  position: {x: 0.07344424, y: 0.09251524, z: -0.014435785}
+  rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+  mesh: {fileID: 4300000, guid: 223f0f065c6f0024c8cd04c0876440bb, type: 2}
+  materials:
+  - {fileID: 2100000, guid: 089ca1eef70a60f43b99683ec8cc7893, type: 2}
+  bones: []
+  cage: []
+  attachmentPoints: []
+  eyePositionLeft: {x: 0, y: 0, z: 0}
+  eyePositionRight: {x: 0, y: 0, z: 0}
+  tailBones: []

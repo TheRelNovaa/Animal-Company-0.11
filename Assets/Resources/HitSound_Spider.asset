@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 132f1108f03ed6a34f142fe7e670de93, type: 3}
+  m_Name: HitSound_Spider
+  m_EditorClassIdentifier:
+  audioClips:
+  - {fileID: 8300000, guid: 62290e51c4a35dc47a39bdf7c9d08ef6, type: 3}
+  - {fileID: 8300000, guid: 0a99f5ee6c173f0409aea21957750dab, type: 3}
+  - {fileID: 8300000, guid: 40659c61600ff064aac20a74d90be247, type: 3}
+  - {fileID: 8300000, guid: 9d15353db21a0d9479db0d93cba90fff, type: 3}
+  - {fileID: 8300000, guid: 4c7ae3d0e1db3b04d9e2474966edcdb9, type: 3}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
+  rolloffMode: 0
+  falloffDistance: 30

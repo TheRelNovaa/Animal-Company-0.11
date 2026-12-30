@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01440042dd0257cc3bf4bc40b1b3cec9, type: 3}
+  m_Name: SingleRoomArchetype
+  m_EditorClassIdentifier:
+  position: {x: 82.29958, y: -444.24994}
+  environmentProfile: {fileID: 11400000, guid: ae47652e5e3c2fe48aac71f2f5780a42, type: 2}
+  label: fall
+  tile: {fileID: 114256069497284392, guid: b6a3256e9c054a9438e43628e0347a4f, type: 2}

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfb1c9690dc634f05f0e9c49ccc584, type: 3}
+  m_Name: ItemData_Cola
+  m_EditorClassIdentifier:
+  itemName: Cola
+  price: 999999
+  value: 27
+  type: 2
+  preview: {fileID: 0}
+  prefab: {fileID: 1709254077376921, guid: 91ca0ba87f7b6144e9d7f29547fef44a, type: 2}

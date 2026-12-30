@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e44147860871fe1bb20f28e177a9836, type: 3}
+  m_Name: LootNode
+  m_EditorClassIdentifier:
+  position: {x: -279.45728, y: -404.03372}
+  value: 3000
+  itemSets:
+  - {fileID: 11400000, guid: e57739b23628d8847b5ab9e07b7d5f50, type: 2}
+  - {fileID: 11400000, guid: 9dee74c83788471489f751f3c548a166, type: 2}

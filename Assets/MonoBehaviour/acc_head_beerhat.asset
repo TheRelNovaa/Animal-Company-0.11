@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1afb35de71f75c078e781af4055f821e, type: 3}
+  m_Name: acc_head_beerhat
+  m_EditorClassIdentifier:
+  itemType: 12
+  slotType: 1
+  isFittedAccessory: 0
+  position: {x: 4.967054E-09, y: 0.09328383, z: -0.16308562}
+  rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+  mesh: {fileID: 4300000, guid: c21c81c7554101645b7cacd5120ded87, type: 2}
+  material: {fileID: 2100000, guid: 8bae05eacc3f26d4c8336f5bf49d7e1f, type: 2}
+  attachment:
+    name: head
+    type: 1
+    position: {x: -0, y: 0.14949352, z: -0.12103241}
+    rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+  cageData: {fileID: 0}
+  refitData:
+    verticesCageSpace: []
+    closestCagePoints: []
+    displacementVectors: []
+    closestCageTriangle:
+  bones:

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01440042dd0257cc3bf4bc40b1b3cec9, type: 3}
+  m_Name: SingleRoomArchetype
+  m_EditorClassIdentifier:
+  position: {x: 348.4337, y: 274.15134}
+  environmentProfile: {fileID: 11400000, guid: 41b663e5f4fc83d4c8d9c71beb0b1499, type: 2}
+  label: Chicken Nest
+  tile: {fileID: 114964469411310401, guid: bd36f523c95ccf14f9dbff83edd90569, type: 2}

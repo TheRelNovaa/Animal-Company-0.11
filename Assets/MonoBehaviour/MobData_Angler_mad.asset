@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb5acef1b7fc35aaf22bc91348871c31, type: 3}
+  m_Name: MobData_Angler_mad
+  m_EditorClassIdentifier:
+  monsterName: Angler-Mad
+  health: 100
+  attackDamage: 22
+  attackSpeed: 0.6
+  walkSpeed:
+  - 3
+  runSpeed:
+  - 13
+  steeringSpeed: 480
+  timeHoldAtNavPoint: 2
+  bodySize: 0.5
+  attackRange: 1.5
+  attackForce: 0
+  searchPrecision:
+  - 3
+  searchWidth:
+  - 100
+  timeChasing: 5
+  timeSearching: 10
+  fov: 180
+  viewDistance:
+  - 4
+  - 8
+  hearingDistance: 16
+  hearingSensitivity: 0.3
+  angerMeterToAttack: 1
+  isRespawnInRandomNavPoint: 1
+  timeRevive: 60
+  emergeSFX: {fileID: 0}
+  encounterSFX: {fileID: 0}
+  footstepSFX: {fileID: 0}
+  attackSFX: {fileID: 0}
+  killSFX: {fileID: 11400000, guid: 87d43f5c892e2894992077a310d7f66f, type: 2}
+  hitSFX: {fileID: 11400000, guid: 87d43f5c892e2894992077a310d7f66f, type: 2}
+  dieSFX: {fileID: 0}

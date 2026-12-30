@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 059ab78c0894da74b43e63f57875cda8, type: 3}
+  m_Name: bp_eye_pug
+  m_EditorClassIdentifier:
+  itemType: 5
+  partType: 3
+  position: {x: 0.05909441, y: 0.07508379, z: 0.027549544}
+  rotation: {x: -0.73994213, y: 0.16636568, z: 0.1982669, w: 0.62088513}
+  mesh: {fileID: 4300000, guid: 4f9627c41723f494ba45e64388ddcefc, type: 2}
+  materials:
+  - {fileID: 2100000, guid: 8e4f9f765a1931945b29396fd7c8a03d, type: 2}
+  bones: []
+  cage: []
+  attachmentPoints: []
+  eyePositionLeft: {x: 0, y: 0, z: 0}
+  eyePositionRight: {x: 0, y: 0, z: 0}
+  tailBones: []

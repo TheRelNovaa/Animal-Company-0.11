@@ -1,0 +1,10 @@
+{
+  "name": "Fusion.XR",
+  "references": [
+    "Fusion.Runtime",
+    "Unity.InputSystem",
+    "Fusion.Sockets",
+    "Fusion.Addons.Physics"
+  ],
+  "allowUnsafeCode": true
+}
