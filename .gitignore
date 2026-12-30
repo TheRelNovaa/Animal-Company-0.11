@@ -10,4 +10,4 @@
 *.user
 *.suo
 bakery_times.log
-Assets/Editor/x64/Bakery/
+Assets/Editor/x64/Bakery//Assets/OcclusionCullingData/
